@@ -11,13 +11,14 @@
 
 <p align="center">
   <a href="https://github.com/rilker/excelmaster/releases/latest/download/ExcelMaster.exe">
-    <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-5b7cfa?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o ExcelMaster" />
+    <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-5b7cfa?style=for-the-badge" alt="Baixar o ExcelMaster" />
   </a>
   <a href="Tutorial-ExcelMaster.pdf">
-    <img src="https://img.shields.io/badge/Como%20usar-Tutorial%20em%20PDF-ef4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Tutorial em PDF" />
+    <img src="https://img.shields.io/badge/Como%20usar-Tutorial%20em%20PDF-ef4444?style=for-the-badge" alt="Tutorial em PDF" />
   </a>
   <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
   <img src="https://img.shields.io/github/v/release/rilker/excelmaster?style=for-the-badge&label=vers%C3%A3o&color=9b6bfa" alt="Versão" />
+  <img src="https://img.shields.io/github/downloads/rilker/excelmaster/total?style=for-the-badge&label=downloads&color=f59e0b" alt="Downloads" />
 </p>
 
 <p align="center">
