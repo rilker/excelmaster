@@ -1,0 +1,73 @@
+<p align="center">
+  <img src="assets/logo-excelmaster.png" width="110" alt="ExcelMaster" />
+</p>
+
+<h1 align="center">ExcelMaster</h1>
+
+<p align="center">
+  <b>Junte planilhas, tire os repetidos e transforme tudo em gráficos.</b><br/>
+  Unir planilhas · Remover duplicidades · Painel de gráficos estilo Power BI · 100% no seu computador
+</p>
+
+<p align="center">
+  <a href="https://github.com/rilker/excelmaster/releases/latest/download/ExcelMaster.exe">
+    <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-5b7cfa?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o ExcelMaster" />
+  </a>
+  <a href="Tutorial-ExcelMaster.pdf">
+    <img src="https://img.shields.io/badge/Como%20usar-Tutorial%20em%20PDF-ef4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Tutorial em PDF" />
+  </a>
+  <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
+  <img src="https://img.shields.io/github/v/release/rilker/excelmaster?style=for-the-badge&label=vers%C3%A3o&color=9b6bfa" alt="Versão" />
+</p>
+
+<p align="center">
+  <img src="assets/tela-graficos.png" width="820" alt="Painel de gráficos do ExcelMaster" />
+</p>
+
+---
+
+## ✨ O que ele faz
+
+| | Recurso | Para que serve |
+|---|---|---|
+| ⧉ | **Unir planilhas** | Junta vários Excel e CSV (e todas as abas) numa planilha só. Reconhece sozinho colunas com nomes parecidos — “E-mail”, “EMAIL”, “e_mail”. |
+| ⊜ | **Remover duplicidades** | Acha a mesma pessoa cadastrada mais de uma vez, mesmo escrita diferente: e-mail com maiúsculas, telefone com ou sem +55, CPF sem o zero. Você revisa antes de tirar. |
+| ◔ | **Gráficos** | Coloque a planilha e o painel é montado sozinho: totais, participação por categoria e evolução por mês. Clique numa barra para filtrar, como no Power BI. |
+| 📤 | **Exportar** | Excel com **gráficos de verdade** (editáveis), imagem, PDF e dados prontos para o Power BI. |
+| 🔒 | **Seguro** | Suas planilhas originais **nunca** são alteradas, e nada sai do seu computador. |
+
+<p align="center">
+  <img src="assets/tela-unir.png" width="820" alt="Unir planilhas no ExcelMaster" />
+</p>
+
+---
+
+## 📖 Como usar
+
+Veja o **[tutorial em PDF](Tutorial-ExcelMaster.pdf)** com o passo a passo e imagens de cada tela do ExcelMaster: unir planilhas, remover duplicidades, gráficos, como comprar e ativar e as dúvidas mais comuns.
+
+## 📥 Como instalar
+
+1. **[Clique aqui para baixar](https://github.com/rilker/excelmaster/releases/latest/download/ExcelMaster.exe)** o `ExcelMaster.exe`. É um arquivo só, não precisa instalar nada.
+2. Dê dois cliques para abrir.
+3. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações → Executar assim mesmo**.
+
+**Requisitos:** Windows 10 ou 11, 64 bits. Abre `.xlsx`, `.xlsm`, `.csv` e `.txt`.
+
+---
+
+## 💳 Planos
+
+| Plano | Preço |
+|---|---|
+| **Teste** (tudo liberado; exportar gráficos só na versão paga) | 7 dias grátis |
+| **Mensal** (30 dias) | R$ 29,90 |
+| **Vitalícia** | R$ 197,00 |
+
+Para comprar, abra o ExcelMaster → **Licença** → clique no plano que você quer. O WhatsApp abre com a mensagem pronta.
+
+---
+
+<p align="center">
+  Criado por <a href="https://github.com/rilker"><b>Rylker Andrade</b></a> · © 2026
+</p>
