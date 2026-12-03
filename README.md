@@ -34,7 +34,7 @@
 | ⧉ | **Unir planilhas** | Junta vários Excel e CSV (e todas as abas) numa planilha só. Reconhece sozinho colunas com nomes parecidos — “E-mail”, “EMAIL”, “e_mail”. |
 | ⊜ | **Remover duplicidades** | Acha a mesma pessoa cadastrada mais de uma vez, mesmo escrita diferente: e-mail com maiúsculas, telefone com ou sem +55, CPF sem o zero. Você revisa antes de tirar. |
 | ◔ | **Gráficos** | Coloque a planilha e o painel é montado sozinho: totais, participação por categoria e evolução por mês. Clique numa barra para filtrar, como no Power BI. |
-| 📤 | **Exportar** | Excel com **gráficos de verdade** (editáveis), imagem, PDF e dados prontos para o Power BI. |
+| 📤 | **Exportar** | Excel com **gráficos de verdade** (editáveis), imagem, PDF e um Excel com **painel no visual do Power BI** + dados prontos para abrir no Power BI. |
 | 🔒 | **Seguro** | Suas planilhas originais **nunca** são alteradas, e nada sai do seu computador. |
 
 <p align="center">
