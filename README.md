@@ -33,12 +33,19 @@
 |---|---|---|
 | ⧉ | **Unir planilhas** | Junta vários Excel e CSV (e todas as abas) numa planilha só. Reconhece sozinho colunas com nomes parecidos — “E-mail”, “EMAIL”, “e_mail”. |
 | ⊜ | **Remover duplicidades** | Acha a mesma pessoa cadastrada mais de uma vez, mesmo escrita diferente: e-mail com maiúsculas, telefone com ou sem +55, CPF sem o zero. Você revisa antes de tirar. |
+| ✦ | **Limpar dados** | Tira espaços sobrando, caracteres invisíveis e acentos quebrados (“SÃ£o Paulo” → “São Paulo”), remove linhas e colunas vazias e aponta valores errados. |
+| Aa | **Padronizar** | Nomes (“JOÃO DA SILVA” → “João da Silva”), telefone com DDD, CPF/CNPJ, CEP, datas e números — com regra por coluna. |
+| ⇄ | **Comparar planilhas** | Compare duas versões e veja o que é igual, o que mudou (e o quê), o que é novo e o que saiu. |
+| ⫽ | **Dividir planilha** | Quebre em vários arquivos: a cada N linhas, em partes iguais, por loja/vendedor, por mês ou por ano. |
+| ⌕ | **Localizar e substituir** | Em todas as abas, com texto, células vazias, valores errados ou expressão regular — com prévia antes de trocar. |
+| ⇆ | **Converter** | Excel ↔ CSV/TXT em lote e .xls antigo → .xlsx, escolhendo separador, codificação e decimal. |
 | ◔ | **Gráficos** | Coloque a planilha e o painel é montado sozinho: totais, participação por categoria e evolução por mês. Clique numa barra para filtrar, como no Power BI. |
+| ⚙ | **Automação** | Rotinas salvas: pasta → unir → limpar → padronizar → tirar repetidos → salvar, com um clique. Tudo fica no **histórico**. |
 | 📤 | **Exportar** | Excel com **gráficos de verdade** (editáveis), imagem, PDF e um Excel com **painel no visual do Power BI** + dados prontos para abrir no Power BI. |
 | 🔒 | **Seguro** | Suas planilhas originais **nunca** são alteradas, e nada sai do seu computador. |
 
 <p align="center">
-  <img src="assets/tela-unir.png" width="820" alt="Unir planilhas no ExcelMaster" />
+  <img src="assets/tela-limpar.png" width="820" alt="Limpar dados no ExcelMaster" />
 </p>
 
 ---
