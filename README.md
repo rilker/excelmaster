@@ -66,16 +66,6 @@
 
 Veja o **[tutorial em PDF](Tutorial-ExcelMaster.pdf)** com o passo a passo e imagens de cada tela do ExcelMaster: unir planilhas, remover duplicidades, gráficos, como comprar e ativar e as dúvidas mais comuns.
 
-## 📥 Como instalar
-
-1. **[Clique aqui para baixar](https://github.com/rilker/excelmaster/releases/latest/download/ExcelMaster.exe)** o `ExcelMaster.exe`. É um arquivo só, não precisa instalar nada.
-2. Dê dois cliques para abrir.
-3. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações → Executar assim mesmo**.
-
-**Requisitos:** Windows 10 ou 11, 64 bits. Abre `.xlsx`, `.xlsm`, `.csv` e `.txt`.
-
----
-
 ## 💳 Planos
 
 | Plano | Preço |
