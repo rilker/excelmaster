@@ -37,7 +37,7 @@
 
 🔄 **Atualização automática:** instalando pelo instalador, as próximas versões chegam sozinhas. O programa só instala uma atualização assinada pelo autor.
 
-<sub>Para conferir o arquivo (SHA-256): `acaaf83b0c5f6b77acc4f825a815b814f3e92f1abf3885a49648073ca2a6c393`</sub>
+<sub>Para conferir o arquivo (SHA-256): `a790e67cbd60b9ed530666c2a62ec547057367ce7b557cc66ebd5f4601432827`</sub>
 
 ---
 
