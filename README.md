@@ -29,20 +29,17 @@
 
 ## 📥 Como instalar
 
-<p>
-  <a href="https://github.com/rilker/excelmaster/releases/latest/download/ExcelMaster-Instalador.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Baixar%20o%20instalador-Windows%2010%20e%2011-0b5fd3?style=for-the-badge" alt="Baixar o instalador" /></a>
-  <a href="https://github.com/rilker/excelmaster/releases"><img src="https://img.shields.io/github/downloads/rilker/excelmaster/total?style=flat&label=Downloads&color=4c8eda&cacheSeconds=300" alt="Downloads" /></a>
-</p>
-
 **[Baixar o instalador do ExcelMaster](https://github.com/rilker/excelmaster/releases/latest/download/ExcelMaster-Instalador.exe)** (Windows 10 e 11, 7 dias grátis)
 
 1. Dê dois cliques no arquivo baixado.
 2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** → **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
 3. Clique em **Instalar** e depois em **Concluir**.
 
+🌐 **O teste grátis precisa de internet** ao abrir o programa. Quem já comprou usa normalmente sem internet.
+
 🔄 **Atualização automática:** instalando pelo instalador, as próximas versões chegam sozinhas. O programa só instala uma atualização assinada pelo autor.
 
-<sub>Para conferir o arquivo (SHA-256): `a790e67cbd60b9ed530666c2a62ec547057367ce7b557cc66ebd5f4601432827`</sub>
+<sub>Para conferir o arquivo (SHA-256): `409b30766308365b1c4da39e1a519cdba22db3e5eec7269dfecd911affd050d1`</sub>
 
 ---
 
